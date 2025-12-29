@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">S72393_soalan1</string>
+    <string name="label_bill">Bill Amount</string>
+    <string name="hint_bill">Enter Your Bill Amount</string>
+    <string name="label_tip">Tip Percentage</string>
+    <string name="btn_calculate">Calculate</string>
+
+</resources>
